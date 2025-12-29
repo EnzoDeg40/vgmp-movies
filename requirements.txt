@@ -1,1 +1,6 @@
+mysql-connector-python
+pillow
+python-dotenv
 requests
+tqdm
+yt-dlp
